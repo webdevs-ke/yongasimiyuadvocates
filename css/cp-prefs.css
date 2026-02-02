@@ -1,0 +1,929 @@
+@charset "UTF-8";
+/* CSS Document */
+
+/*
+font-family:"HelveticaNeueW02-45Ligh";
+font-family:'HelveticaNeueW02-55Roma';
+font-family:'HelveticaNeueW02-65Medi';
+font-family:'HelveticaNeueW02-75Bold';
+*/
+
+/* ------------------------------------------------ OKTA SIGN-IN WIDGET STYLES --------------------------------------------- */
+
+body.header_overlap main, body.header_overlap main div.parsys, body.header_overlap main div.parsys div.colconverter2, body.header_overlap main div.parsys article.article_2colconverter, body.header_overlap main div.parsyscol1 {
+	overflow: visible !important;
+	z-index: 1;
+}
+
+body.header_overlap main, body.header_overlap main div.responsivegrid, body.header_overlap main div.responsivegrid div.colconverter2, body.header_overlap main div.responsivegrid article.article_2colconverter, body.header_overlap main div.parsyscol1 {
+	overflow: visible !important;
+	z-index: 1;
+}
+
+/*div.parsyscol1 {
+	z-index: 1002 !important;
+}*/
+
+body.header_overlap #header_h2_h3 {
+	display: none !important;
+}
+
+body.header_overlap #aside_2col_container {
+	padding: 0px !important;
+}
+
+div.div_prefs_form {
+	margin-top: -220px;
+	background-color: #ffffff;
+	padding-left: 60px;
+	padding-right: 60px;
+	margin-left: -60px;
+	padding-top: 40px;
+	-webkit-box-shadow: 57px -38px 51px -26px rgba(0,0,0,0.17);
+	-moz-box-shadow: 57px -38px 51px -26px rgba(0,0,0,0.17);
+	box-shadow: 57px -38px 51px -26px rgba(0,0,0,0.17);
+}
+
+@media only screen and (max-width: 1000px) {
+	div.div_prefs_form {
+		padding-left: 75px !important;
+		padding-right: 15px !important;
+	}
+}
+
+div.div_prefs_form_right {
+	padding-left: 20px;
+	padding-right: 50px;
+}
+
+h2.h2_prefs, h3.h3_prefs, h4.h4_prefs {
+	font-size: 50px !important;
+	color: #000000;
+	font-family:'HelveticaNeueW02-75Bold';
+	line-height: 50px !important;
+	display: block;
+	position: relative;
+	padding-bottom: 0px !important;
+}
+
+h3.h3_prefs {
+	color: #d6af02;
+}
+
+h5.h5_prefs {
+	font-size: 20px !important;
+    color: #000000;
+    font-family: 'HelveticaNeueW02-75Bold';
+    line-height: 30px !important;
+    display: block;
+    position: relative;
+    padding-bottom: 20px !important;
+}
+
+div.div_prefs_form > h3.h3_prefs {
+	padding-bottom: 40px !important;
+}
+
+
+form#prefs_form {
+    position: relative;
+	padding-top: 0px;
+}
+
+form#prefs_form fieldset {
+	display: block;
+    border: none;
+    overflow: hidden;
+    padding: 0px;
+	outline: 0;
+	border-width: 0px !important;
+	border-collapse: collapse;
+	border-color: #ffffff !important;
+}
+
+form#prefs_form fieldset.fieldset_style_underline {
+	padding: 15px;
+    padding-bottom: 10px !important;
+    margin-bottom: 30px;
+    border: 2px #f2f2f2 solid !important;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+form#prefs_form fieldset.fieldset_hasdependency {
+	padding: 20px;
+	background-color: #f2f2f2;
+	margin-top: -40px;
+    border-radius: 12px;
+	margin-bottom: 20px;
+}
+
+form#prefs_form fieldset.fieldset_hasdependency li {
+	background-color: #f2f2f2;
+}
+
+form#prefs_form fieldset.fieldset_addleftpad {
+	padding-left: 70px;
+    width: calc(100% - 90px);
+}
+
+form#prefs_form section.cp_prefs_tab fieldset {
+	padding-bottom: 15px;
+}
+
+form#prefs_form fieldset legend {
+    display: none;
+    width: 100%;
+    height: 30px;
+    float: left;
+    overflow: hidden;
+	font-size: 20px;
+    color: #000000;
+	font-family:'HelveticaNeueW02-75Bold';
+}
+
+form#prefs_form fieldset label {
+    font-size: 10px;
+	cursor: pointer;
+}
+
+form#prefs_form fieldset ul {
+	display: block;
+    position: relative;
+    overflow: hidden;
+    float: none;
+    clear: both;
+    list-style: none;
+}
+
+form#prefs_form fieldset > ul > li {
+    font-family:'HelveticaNeueW02-75Bold';
+    display: block;
+    position: relative;
+    overflow: hidden;
+	background-color: #FFFFFF;
+    border-radius: 5px;
+	margin-bottom: 5px;
+}
+
+form#prefs_form fieldset > ul > li > ul {
+    padding-top: 5px;
+    padding-left: 15px;
+}
+
+form#prefs_form fieldset > ul > li > ul > li {
+    font-family:'HelveticaNeueW02-55Roma';
+    padding: 5px
+}
+
+
+form#prefs_form fieldset ul li input[type=text] {
+    float: none;
+    font-size: 14px;
+	clear: both;
+	border: 1px solid #999999;
+	border-radius: 5px;
+	background-color: #FFFFFF;
+	display: block;
+	padding: 15px;
+	width: calc(100% - 32px);
+	margin-bottom: 15px;
+}
+
+form#prefs_form fieldset ul li input[type=text]:focus, form#prefs_form fieldset ul li select:focus {
+	outline: 0;
+    border: 1px solid #000000;
+    background-color: #EBEBEB;
+}
+
+form#prefs_form fieldset ul li input[type=checkbox] {
+	margin-right: 5px;
+}
+
+form#prefs_form fieldset ul li label {
+	/* 
+    text-transform: uppercase;
+	font-size: 12px;
+    */
+    font-size: 14px;
+	margin-bottom: 5px;
+	display: block;
+}
+
+form#prefs_form fieldset p {
+	font-family:'HelveticaNeueW02-55Roma';
+    font-size: 14px;
+    margin-bottom: 10px;
+	line-height: 18px;
+}
+
+section.cp_prefs_tab {
+	margin-top: 0px;
+}
+
+form.form_subscribe section.cp_prefs_tab {
+	display: none;
+}
+
+form.form_unsubscribe section.cp_prefs_signoff {
+	display: none;
+    min-height: 500px;
+}
+
+section.cp_prefs_tab_unsubscribe {
+	margin-top: 0px;
+}
+
+section.cp_prefs_tab h3, section.cp_prefs_tab h4 {
+	display: block;
+    padding-bottom: 10px;
+    font-size: 26px;
+    line-height: 30px;
+    font-family: 'HelveticaNeueW02-75Bold';
+    color: #000000;
+}
+
+section.cp_prefs_tab_unsubscribe h3 {
+	font-size: 24px !important;
+	line-height: 30px !important;
+	margin-bottom: 20px;
+}
+
+section.cp_prefs_tab_unsubscribe h4 {
+	font-size: 14px !important;
+	line-height: 18px !important;
+	color: #333333 !important;
+	font-family:'HelveticaNeueW02-55Roma' !important;
+}
+
+div.div_prefs_form_right h2 {
+	font-size: 24px !important;
+	line-height: 30px !important;
+	margin-bottom: 20px;
+}
+
+div.div_prefs_form_right h3 {
+	font-size: 14px !important;
+	line-height: 18px !important;
+	color: #333333 !important;
+	font-family:'HelveticaNeueW02-55Roma' !important;
+}
+
+section.cp_prefs_tab h4 {
+	display: block;
+    color: #d69f06;
+	font-family:'HelveticaNeueW02-75Bold';
+	padding-bottom: 60px !important;
+}
+
+form#prefs_form input[type=submit] {
+	font-family: 'HelveticaNeueW02-55Roma';
+    font-size: 14px;
+    display: block;
+    overflow: hidden;
+    position: relative;
+    overflow: hidden;
+    background-color: #000000;
+    text-align: centered !important;
+    border: none;
+    outline: none;
+    padding: 10px;
+    width: 100%;
+    color: #FFFFFF;
+    text-transform: uppercase;
+}
+
+
+form#prefs_form fieldset ul li.li_checkbox.cc_issubscribe, form#prefs_form fieldset ul li.li_checkbox.cc_isunsubscribe, form#prefs_form fieldset.fieldset_istoplevel {
+	font-size: 16px;
+	line-height: 25px;
+	color: #333333;
+	font-family: 'HelveticaNeueW02-75Bold';
+}
+
+form#prefs_form fieldset.fieldset_istoplevel p {
+	color: #999999;
+}
+
+form#prefs_form fieldset ul li.li_checkbox.cc_issubscribe > input.input_checkbox, 
+form#prefs_form fieldset ul li.li_checkbox.cc_isunsubscribe > input.input_checkbox,
+form.form_relevance_alpha input.input_checkbox, form.form_expose_abstract input.input_checkbox {
+	/* visibility: hidden; */
+    /* Changed to opactiy for accessibility */
+    opacity: 0;
+}
+
+form#prefs_form fieldset ul li.li_checkbox.cc_issubscribe > input.input_checkbox:focus + div label, form#prefs_form fieldset ul li.li_checkbox.cc_isunsubscribe > input.input_checkbox:focus + div label {
+	background-color: #4E575C;
+}
+
+form#prefs_form fieldset ul li.cc_issubscribe div.div_checkbox, 
+form#prefs_form fieldset ul li.cc_isunsubscribe div.div_checkbox,
+form.form_relevance_alpha div.div_checkbox, form.form_expose_abstract div.div_checkbox {
+	width: 50px;
+    height: 25px;
+    background: #ebebeb;
+    position: relative;
+    border-radius: 3px;
+	transition: all .5s ease;
+	border-radius: 16px;
+	float: left;
+}
+
+form#prefs_form fieldset ul li.cc_issubscribe div.div_checkbox label, 
+form#prefs_form fieldset ul li.cc_isunsubscribe div.div_checkbox label,
+form.form_relevance_alpha div.div_checkbox label, form.form_expose_abstract div.div_checkbox label {
+	width: 50px;
+    height: 25px;
+    background: #ebebeb;
+    position: relative;
+    border-radius: 3px;
+	transition: all .5s ease;
+	border-radius: 16px;
+	float: left;
+}
+
+form#prefs_form fieldset ul li.cc_issubscribe div.div_checkbox label div.div_slider, 
+form#prefs_form fieldset ul li.cc_isunsubscribe div.div_checkbox label div.div_slider,
+form.form_relevance_alpha div.div_checkbox label div.div_slider, form.form_expose_abstract div.div_checkbox label div.div_slider {
+	display: block;
+    width: 21px;
+    height: 21px;
+    border-radius: 50%;
+    cursor: pointer;
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    background: #ffffff;
+	font-size: 0px;
+	transition: all .5s ease;
+}
+
+form#prefs_form fieldset ul li.li_checkbox.cc_issubscribe input.input_checkbox:checked + div label div.div_slider, 
+form#prefs_form fieldset ul li.li_checkbox.cc_isunsubscribe input.input_checkbox:checked + div label div.div_slider,
+form.form_relevance_alpha input.input_checkbox:checked + div label div.div_slider, form.form_expose_abstract input.input_checkbox:checked + div label div.div_slider {
+    left: 27px;
+}
+
+form#prefs_form fieldset ul li.li_checkbox.cc_issubscribe input.input_checkbox:checked + div label, 
+form#prefs_form fieldset ul li.li_checkbox.cc_isunsubscribe input.input_checkbox:checked + div label,
+form.form_relevance_alpha input.input_checkbox:checked + div label, form.form_expose_abstract input.input_checkbox:checked + div label {
+	background-color: #c5a206;
+}
+
+form#prefs_form fieldset ul li.cc_isnotsubscribe > div > label > div.div_slider, form#prefs_form fieldset ul li.cc_isnotunsubscribe > div > label > div.div_slider {
+	display: inline;
+}
+
+form#prefs_form fieldset ul li.li_checkbox.cc_issubscribe p, form#prefs_form fieldset ul li.li_checkbox.cc_isunsubscribe p {
+	padding-left: 72px;
+	font-size: 14px;
+	line-height: 18px;
+	margin-top: 5px;
+	color: #999999;
+}
+
+form#prefs_form fieldset ul li.cc_isnotsubscribe, form#prefs_form fieldset ul li.cc_isnotunsubscribe {
+	padding: 15px;
+	padding-top: 0px;
+	padding-bottom: 0px;
+	padding-right: 38px;
+	border: 1px solid #999999;
+	border-radius: 5px;
+	margin-left: 70px;
+	display: none;
+	position: relative;
+	overflow: hidden;
+	padding-right: 0px;
+	padding-left: 0px;
+}
+
+form#prefs_form fieldset.fieldset_istoplevel {
+	overflow: visible !important;
+}
+
+form#prefs_form fieldset.fieldset_istoplevel > ul {
+	overflow: visible !important;
+}
+
+form#prefs_form fieldset.fieldset_istoplevel > ul > li {
+	display: block;
+	margin-left: 0px;
+	width: calc(50% - 7px);
+	overflow: visible;
+	float: left;
+}
+
+@media only screen and (max-width: 1080px) {
+	form#prefs_form fieldset.fieldset_istoplevel > ul > li {
+		width: calc(100% - 7px);
+	}
+}
+
+form#prefs_form fieldset.fieldset_istoplevel > ul > li:nth-child(even) {
+	float: right;
+}
+
+form#prefs_form fieldset.fieldset_istoplevel > ul > li > div {
+	display: table;
+	height: 60px;
+	width: 100%;
+}
+
+form#prefs_form fieldset.fieldset_istoplevel > ul > li > div > label {
+	padding-top: 0px !important;
+	padding-bottom: 0px !important;
+	padding-left: 15px;
+	padding-right: 38px;
+}
+
+form#prefs_form fieldset.fieldset_istoplevel > ul > li ul {
+	position: absolute !important;
+	background-color: #ffffff;
+	width: calc(200% - 23px);
+	padding: 15px !important;
+	z-index: 2;
+	top: calc(100% - 15px);
+	left: -1px;
+	border: 1px solid #999999;
+	border-radius: 5px;
+	border-top: 0px;
+	border-top-left-radius: 0px;
+	border-top-right-radius: 0px;
+	-webkit-box-shadow: 0px 24px 16px -3px rgba(0,0,0,0.12);
+	-moz-box-shadow: 0px 24px 16px -3px rgba(0,0,0,0.12);
+	box-shadow: 0px 24px 16px -3px rgba(0,0,0,0.12);
+}
+
+form#prefs_form fieldset.fieldset_istoplevel > ul > li:nth-child(even) ul {
+	left: calc(-100% - 8px);
+}
+
+@media only screen and (max-width: 1080px) {
+	form#prefs_form fieldset.fieldset_istoplevel > ul > li ul {
+		width: calc(100% - 30px);
+		left: -1px !important;
+	}
+}
+
+form#prefs_form fieldset.fieldset_istoplevel > ul > li:hover ul {
+	border: 1px solid #d4a507;
+	border-radius: 5px;
+	border-top: 0px;
+	border-top-left-radius: 0px;
+	border-top-right-radius: 0px;
+}
+
+form#prefs_form fieldset.fieldset_istoplevel > ul > li ul::before {
+	content: "";
+	position: absolute;
+	width: calc(50% + 3px);
+	top: 0px;
+	right: 0px;
+	border-top: 1px solid #999999;
+	-webkit-box-shadow: 0px 24px 16px -3px rgba(0,0,0,0.12);
+	-moz-box-shadow: 0px 24px 16px -3px rgba(0,0,0,0.12);
+	box-shadow: 0px 24px 16px -3px rgba(0,0,0,0.12);
+}
+
+@media only screen and (max-width: 1080px) {
+form#prefs_form fieldset.fieldset_istoplevel > ul > li ul::before {
+		display: none !important;
+	}
+}
+
+form#prefs_form fieldset.fieldset_istoplevel > ul > li:nth-child(even) ul::before {
+	right: auto;
+	left: 0px;
+}
+
+form#prefs_form fieldset.fieldset_istoplevel > ul > li:hover ul::before {
+	border-top: 1px solid #cc9e09;
+}
+
+
+form#prefs_form fieldset ul li.cc_isnotsubscribe:hover, form#prefs_form fieldset ul li.cc_isnotunsubscribe:hover {
+	border: 1px solid #cfa007;
+	
+}
+
+
+form#prefs_form fieldset ul li.cc_isnotsubscribe ul, form#prefs_form fieldset ul li.cc_isnotunsubscribe ul {
+	padding: 10px;
+	display: block;
+	display: none;
+	margin-top: 10px;
+	overflow: hidden;
+	position: relative;
+	overflow: hidden;
+}
+
+form#prefs_form fieldset ul li.li_ccisfrequency ul {
+	padding: 0px;
+}
+
+form#prefs_form fieldset ul li.li_ccisfrequency div {
+	background-color: transparent !important;
+}
+
+form#prefs_form fieldset ul li.li_ccisfrequency div > label {
+	color: #999999 !important;
+	padding-left: 0px !important;
+}
+
+form#prefs_form fieldset ul li.cc_isnotsubscribe ul li, form#prefs_form fieldset ul li.cc_isnotunsubscribe ul li {
+	padding: 0px;
+}
+
+form#prefs_form fieldset ul li.cc_isnotsubscribe ul li.li_ccisfrequency, form#prefs_form fieldset ul li.li_ccisfrequency {
+	border: 0px !important;
+	text-transform: uppercase;
+    margin-bottom: 5px;
+	padding: 0px;
+	color: #999999;
+}
+
+form#prefs_form fieldset ul li.cc_isnotsubscribe ul li.li_ccisfrequency span, form#prefs_form fieldset ul li.li_ccisfrequency span {
+	display: none !important;
+}
+
+form#prefs_form fieldset ul li.cc_isnotsubscribe ul li.li_ccisfrequency label, form#prefs_form fieldset ul li.li_ccisfrequency label {
+	font-size: 12px !important;
+}
+
+form#prefs_form fieldset ul li.cc_isnotsubscribe ul li.li_ccisfrequency > label, form#prefs_form fieldset ul li.li_ccisfrequency > label {
+	color: #999999 !important;
+}
+
+form#prefs_form fieldset ul li.cc_isnotsubscribe ul li.li_ccisfrequency label::after, form#prefs_form fieldset ul li.li_ccisfrequency label::after {
+	display: none;
+}
+
+form#prefs_form fieldset ul li.cc_isnotsubscribe ul li.li_ccisfrequency ul, form#prefs_form fieldset ul li.li_ccisfrequency ul {
+	display: block !important;
+	width: 200px;
+	border: 1px solid #999999;
+	border-radius: 5px;
+}
+
+form#prefs_form fieldset ul li.cc_isnotsubscribe ul li.li_ccisfrequency ul li label, form#prefs_form fieldset ul li.li_ccisfrequency ul li label {
+	margin: 0px;
+	width: 100px;
+	text-align: center;
+	padding: 0px;
+	padding-top: 15px;
+	padding-bottom: 15px;
+	text-transform: capitalize !important;
+	font-size: 14px !important;
+	font-family:'HelveticaNeueW02-75Bold';
+	background-color: transparent !important;
+	height: 16px;
+	background-image: url("../../etc/designs/cc/images/ccprefs-toggle.html");
+	background-position: -100px 0px;
+	background-size: 100px 46px;
+	background-repeat: no-repeat;
+	border-radius: 0px !important;
+}
+
+form#prefs_form fieldset ul li.cc_isnotsubscribe ul li.li_ccisfrequency ul li:first-child label, form#prefs_form fieldset ul li.li_ccisfrequency ul li:first-child label {
+	background-position: 100px 0px;
+}
+
+form#prefs_form fieldset ul li.cc_isnotsubscribe ul li.li_ccisfrequency ul li input:checked + label, form#prefs_form fieldset ul li.li_ccisfrequency ul li input:checked + label {
+	background-position: 0px 0px;
+}
+
+form#prefs_form fieldset ul li.cc_isnotsubscribe input.input_checkbox, form#prefs_form fieldset ul li.cc_isnotunsubscribe input.input_checkbox {
+	/* display: none; */
+    opacity: 0; /* Hide it from view in an accessible way */
+    position: absolute; /* Take it out of stacking context */
+    top: 0px;
+    left: 0px;
+}
+
+form#prefs_form fieldset ul li.cc_isnotsubscribe input.input_checkbox:focus + label, form#prefs_form fieldset ul li.cc_isnotunsubscribe input.input_checkbox:focus + label {
+	background-color: #CCCCCC;
+    color: #000000;
+}
+
+form#prefs_form fieldset ul li.cc_isnotsubscribe input.input_checkbox:focus + div label, form#prefs_form fieldset ul li.cc_isnotunsubscribe input.input_checkbox:focus + div label {
+	color: #000000;
+}
+
+form#prefs_form fieldset ul li.cc_isnotsubscribe > div > label, form#prefs_form fieldset ul li.cc_isnotunsubscribe > div > label {
+	margin-bottom: 0px;
+	color: #999999;
+	text-transform: inherit;
+	font-size: 14px;
+	transition: all .5s ease;
+	display: table-cell;
+	vertical-align: middle;
+	line-height: 20px;
+	padding-top: 20px;
+	padding-bottom: 20px;
+	padding-left: 15px;
+	padding-right: 36px;
+}
+
+form#prefs_form fieldset ul li.li_ccisfrequency > div > label, form#prefs_form fieldset ul li.li_ccisfrequency > div > label {
+	padding-bottom: 0px;
+	padding-top: 0px;
+}
+
+form#prefs_form fieldset ul li.cc_isnotsubscribe > div > label.selected, form#prefs_form fieldset ul li.cc_isnotunsubscribe > div > label.selected {
+	color: #d3ae09;
+	transition: all .5s ease;
+}
+
+form#prefs_form fieldset ul li.cc_isnotsubscribe.checked > div, form#prefs_form fieldset ul li.cc_isnotunsubscribe.checked > div,
+form#prefs_form fieldset ul li.cc_isnotsubscribe > input:checked + div, form#prefs_form fieldset ul li.cc_isnotunsubscribe > input:checked + div {
+	background-color: #d3ae09;
+	color: #ffffff;
+}
+form#prefs_form fieldset ul li.cc_isnotsubscribe > div.open {
+	background-color: transparent !important;
+	color: #d3ae09 !important;
+}
+
+form#prefs_form fieldset ul li.cc_isnotsubscribe > div.open label  {
+	color: #d3ae09 !important;
+}
+
+form#prefs_form fieldset ul li.cc_isnotsubscribe > div.open label::after  {
+	color: #d3ae09 !important;
+}
+
+form#prefs_form fieldset ul li.cc_isnotsubscribe.checked > div > label, form#prefs_form fieldset ul li.cc_isnotunsubscribe.checked > div > label,
+form#prefs_form fieldset ul li.cc_isnotsubscribe > input:checked + div > label, form#prefs_form fieldset ul li.cc_isnotunsubscribe > input:checked + div > label {
+	color: #ffffff;
+}
+
+form#prefs_form fieldset ul li.cc_isnotsubscribe.checked > div > label::after, 
+form#prefs_form fieldset ul li.cc_isnotunsubscribe.checked > div > label::after,
+form#prefs_form fieldset ul li.cc_isnotsubscribe > input:checked + div > label::after, 
+form#prefs_form fieldset ul li.cc_isnotunsubscribe > input:checked + div > label::after {
+	color: #ffffff;
+}
+
+form#prefs_form fieldset ul li.cc_isnotsubscribe > div > label::after, 
+form#prefs_form fieldset ul li.cc_isnotunsubscribe > div > label::after {
+	content: "∟";
+	color: #999999;
+  	float: right;
+	font-size: 18px;
+	line-height: 18px;
+	transition: all .5s ease;
+	width: 10px;
+	height: 22px;
+	text-align: center;
+	position: absolute;
+	top: 18px;
+	right: 15px;
+	transform: rotate(315deg);
+}
+
+
+form#prefs_form fieldset ul li.cc_isnotsubscribe.nochildren > div > label::after, 
+form#prefs_form fieldset ul li.cc_isnotunsubscribe.nochildren > div > label::after {
+	content: "+";
+	transform: rotate(0deg);
+}
+
+form#prefs_form fieldset ul li.cc_isnotsubscribe.nochildren.checked > div > label::after, form#prefs_form fieldset ul li.cc_isnotunsubscribe.nochildren.checked > div > label::after, 
+form#prefs_form fieldset ul li.cc_isnotsubscribe.nochildren > input:checked + div > label::after, form#prefs_form fieldset ul li.cc_isnotunsubscribe.nochildren > input:checked + div > label::after {
+	transform: rotate(315deg);
+}
+
+form#prefs_form fieldset ul li.cc_isnotsubscribe > div > label.selected::after, form#prefs_form fieldset ul li.cc_isnotunsubscribe > div > label.selected::after {
+	transform: rotate(135deg);
+	transition: all .5s ease;
+	color: #ffffff;
+}
+
+form#prefs_form fieldset ul li.cc_isnotsubscribe ul label, form#prefs_form fieldset ul li.cc_isnotunsubscribe ul label {
+	padding-top: 15px;
+	padding-bottom: 15px;
+	padding-left: 10px;
+	padding-right: 20px;
+	margin-right: 5px;
+	border-radius: 5px;
+	width: calc(50% - 35px);
+	float: left;
+	text-transform: inherit;
+	font-size: 14px;
+	display: block;
+	transition: all .5s ease;
+	position: relative;
+}
+
+@media only screen and (max-width: 1080px) {
+	form#prefs_form fieldset ul li.cc_isnotsubscribe ul label, form#prefs_form fieldset ul li.cc_isnotunsubscribe ul label {
+		width: calc(100% - 25px);
+	}
+}
+
+form#prefs_form fieldset ul li.cc_isnotsubscribe ul label::after, form#prefs_form fieldset ul li.cc_isnotunsubscribe ul label::after { 
+	content: "+";
+  	color: #d3ae09;
+  	float: right;
+	font-size: 18px;
+	line-height: 18px;
+	transition: all .5s ease;
+	width: 10px;
+	height: 22px;
+	text-align: center;
+	position: absolute;
+	top: 12px;
+	right: 10px;
+}
+
+
+form#prefs_form fieldset ul li.cc_isnotsubscribe ul input.input_checkbox:checked + label, form#prefs_form fieldset ul li.cc_isnotunsubscribe ul input.input_checkbox:checked + label {
+	background-color: #d3ae09;
+	color: #ffffff;
+	transition: all .5s ease;
+}
+
+form#prefs_form fieldset ul li.cc_isnotsubscribe ul input.input_checkbox:checked + label::after, form#prefs_form fieldset ul li.cc_isnotunsubscribe ul input.input_checkbox:checked + label::after {
+	color: #ffffff;
+	transition: all .5s ease;
+	transform: rotate(225deg);
+}
+
+form#prefs_form fieldset ul li.cc_isnotsubscribe ul input.input_checkbox:focus + label::after, form#prefs_form fieldset ul li.cc_isnotunsubscribe ul input.input_checkbox:focus + label::after {
+	color: #FFFFFF;
+}
+
+form#prefs_form ul li select {
+    padding: 15px;
+    padding-right: 38px;
+    border: 1px solid #999999;
+    border-radius: 5px;
+    position: relative;
+    overflow: scroll;
+	color: #000000;
+    text-transform: inherit;
+    font-size: 14px;
+	font-family:'HelveticaNeueW02-55Roma' !important;
+	width: calc(100% - 50px);
+	width: 100%;
+	height: auto;
+	margin-bottom: 15px;
+	display: block;
+}
+
+li.li_hide {
+	display: none !important;
+}
+
+input#prefs_form_submit, input#unsubscribe_form_submit {
+	margin-top: 40px;
+	margin-bottom: 40px;
+	width: 200px !important;
+	background-color: #34C83E !important;
+	border-radius: 5px;
+	text-transform: inherit !important;
+	font-family:'HelveticaNeueW02-75Bold' !important;
+	transition: all 1s ease;
+}
+
+input#prefs_form_submit:focus, input#unsubscribe_form_submit:focus {
+	background-color: #000000 !important;
+	transition: all 1s ease;
+}
+
+ul#ul_pref_crumb {
+	list-style: none;
+	display: block;
+	padding-top: 20px;
+	overflow: visible;
+	padding-left: 20px;
+	transition: all 1s ease;
+}
+
+ul#ul_pref_crumb li {
+	list-style: none;
+	display: block;
+	padding-top: 40px;
+	padding-bottom: 0px;
+	line-height: 30px;
+	font-size: 16px;
+	border-left: 3px solid #d2d2d2;
+	transition: all 1s ease;
+}
+
+ul#ul_pref_crumb li.complete {
+	border-left: 3px solid #d3ae09;
+	transition: all 1s ease;
+}
+
+
+ul#ul_pref_crumb li.complete {
+	padding-bottom: 40px;
+	padding-top: 0px;
+}
+
+ul#ul_pref_crumb li.active {
+	padding-top: 0px;
+}
+
+ul#ul_pref_crumb li:first-child {
+	padding-top: 0px !important;
+}
+
+ul#ul_pref_crumb li:last-child {
+	padding-bottom: 0px !important;
+}
+
+ul#ul_pref_crumb li span {
+	font-family:'HelveticaNeueW02-75Bold';
+	display: inline-block;
+	width: 30px;
+	height: 30px;
+	line-height: 30px;
+	font-size: 16px;
+	text-align: center;
+	border-radius: 25px;
+	margin-right: 20px;
+	border: 3px solid #d2d2d2;
+	background-color: #ffffff;
+	color: #d2d2d2;
+	margin-left: -19px;
+	background-image: url("../../etc/designs/cc/images/cp-icon-tick-white.html");
+	background-repeat: no-repeat;
+	background-position: -40px 2px;
+	background-size: 25px 25px;
+	transition: all 1s ease;
+}
+
+ul#ul_pref_crumb li.complete span {
+    color: #FFFFFF;
+    background-color: #d3ae09;
+	border: 3px solid #d3ae09;
+	text-indent: 40px;
+	transition: all 1s ease;
+	background-position: 3px 2px;
+}
+
+ul#ul_pref_crumb li.active span, ul#ul_pref_crumb li:first-child span {
+	color: #ffffff;
+	background-color: #d3ae09;
+	border: 3px solid #d3ae09;
+	transition: all 1s ease;
+}
+
+ul#ul_pref_crumb li strong {
+	font-family:'HelveticaNeueW02-75Bold';
+	color: #d2d2d2;
+	transition: all 1s ease;
+}
+
+ul#ul_pref_crumb li:first-child strong, ul#ul_pref_crumb li.active strong {
+	color: #d3ae09;
+	transition: all 1s ease;
+}
+
+ul#ul_pref_crumb li.complete strong {
+	color: #d2d2d2 !important;
+	transition: all 1s ease;
+}
+
+/* ------------------------------------------------ Error Trapping --------------------------------------------- */
+
+input.input_error {
+    background-image: url(../../content/dam/cliffordchance/client-portal/icons/cp-icon-cross-red.html);
+    background-repeat: no-repeat;
+    background-position: 97.5% center;
+    background-size: 30px 30px;
+}
+
+input.input_ok {
+    background-image: url(../../content/dam/cliffordchance/client-portal/icons/cp-icon-tick-blue.html);
+    background-repeat: no-repeat;
+    background-position: 97.5% center;
+    background-size: 30px 30px;
+}
+
+span.span_error {
+    font-size: 14px;
+	color: #E40138;
+    display: block;
+    opacity: 0;
+    height: 0px;
+    transition: all 0.5s ease;
+}
+
+div.div_error_block {
+    font-family:'HelveticaNeueW02-75Bold';
+    font-size: 14px;
+    text-align: center;
+	color: #FFFFFF;
+    background-color: #E40138;
+    display: block;
+    height: auto;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    margin-right: 5px;
+    transition: all 0.5s ease;
+}
